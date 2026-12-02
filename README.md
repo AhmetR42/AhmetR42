@@ -8,6 +8,14 @@ I'm a second-year MBO ICT student in the Netherlands, looking for a **full-stack
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/AhmetR42/shiftly"><img src="assets/shiftly.webp" alt="Shiftly"></a>
+      <h3><a href="https://github.com/AhmetR42/shiftly">Shiftly</a> · <a href="https://shiftly-5aum.onrender.com/">live demo</a></h3>
+      Shift planning for supermarket teams. A weekly rota with drag and drop and live warnings for rest time and contract hours, plus shift swaps, time off and availability for employees.<br><br>
+      <code>React</code> <code>TypeScript</code> <code>Laravel</code>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/AhmetR42/centwise"><img src="assets/centwise.webp" alt="Centwise"></a>
       <h3><a href="https://github.com/AhmetR42/centwise">Centwise</a> · <a href="https://centwise-5y03.onrender.com/">live demo</a></h3>
@@ -42,5 +50,5 @@ Every project has its own design, an English and Dutch interface, and tests that
 ## What I work with
 
 **Backend:** PHP, Laravel, Python, FastAPI, REST APIs, SQL (SQLite, MySQL)  
-**Frontend:** JavaScript, HTML, CSS, SVG charts and animation, responsive layouts  
+**Frontend:** React, TypeScript, JavaScript, HTML, CSS, SVG charts and animation, responsive layouts  
 **Tools:** Git, GitHub Actions, Docker, PHPUnit, pytest
